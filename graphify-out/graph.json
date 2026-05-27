@@ -1,0 +1,6102 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": ".eslintrc.json",
+      "file_type": "code",
+      "source_file": ".eslintrc.json",
+      "source_location": "L1",
+      "id": "eslintrc_json",
+      "community": 18,
+      "norm_label": ".eslintrc.json"
+    },
+    {
+      "label": "extends",
+      "file_type": "code",
+      "source_file": ".eslintrc.json",
+      "source_location": "L2",
+      "id": "jsecology_eslintrc_extends",
+      "community": 18,
+      "norm_label": "extends"
+    },
+    {
+      "label": "next.config.ts",
+      "file_type": "code",
+      "source_file": "next.config.ts",
+      "source_location": "L1",
+      "id": "next_config_ts",
+      "community": 19,
+      "norm_label": "next.config.ts"
+    },
+    {
+      "label": "nextConfig",
+      "file_type": "code",
+      "source_file": "next.config.ts",
+      "source_location": "L3",
+      "id": "jsecology_next_config_nextconfig",
+      "community": 19,
+      "norm_label": "nextconfig"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "id": "package_json",
+      "community": 2,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "id": "jsecology_package_name",
+      "community": 2,
+      "norm_label": "name"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "id": "jsecology_package_version",
+      "community": 2,
+      "norm_label": "version"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "id": "jsecology_package_private",
+      "community": 2,
+      "norm_label": "private"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "id": "jsecology_package_scripts",
+      "community": 2,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "id": "jsecology_package_scripts_dev",
+      "community": 2,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "id": "jsecology_package_scripts_build",
+      "community": 2,
+      "norm_label": "build"
+    },
+    {
+      "label": "start",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "id": "jsecology_package_scripts_start",
+      "community": 2,
+      "norm_label": "start"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "id": "jsecology_package_scripts_lint",
+      "community": 2,
+      "norm_label": "lint"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "id": "jsecology_package_dependencies",
+      "community": 6,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "@hookform/resolvers",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "id": "jsecology_package_dependencies_hookform_resolvers",
+      "community": 6,
+      "norm_label": "@hookform/resolvers"
+    },
+    {
+      "label": "@mojs/core",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "id": "jsecology_package_dependencies_mojs_core",
+      "community": 6,
+      "norm_label": "@mojs/core"
+    },
+    {
+      "label": "@react-three/drei",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "id": "jsecology_package_dependencies_react_three_drei",
+      "community": 6,
+      "norm_label": "@react-three/drei"
+    },
+    {
+      "label": "@react-three/fiber",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "id": "jsecology_package_dependencies_react_three_fiber",
+      "community": 6,
+      "norm_label": "@react-three/fiber"
+    },
+    {
+      "label": "@theatre/core",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "id": "jsecology_package_dependencies_theatre_core",
+      "community": 6,
+      "norm_label": "@theatre/core"
+    },
+    {
+      "label": "@theatre/studio",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "id": "jsecology_package_dependencies_theatre_studio",
+      "community": 6,
+      "norm_label": "@theatre/studio"
+    },
+    {
+      "label": "animejs",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "id": "jsecology_package_dependencies_animejs",
+      "community": 6,
+      "norm_label": "animejs"
+    },
+    {
+      "label": "framer-motion",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "id": "jsecology_package_dependencies_framer_motion",
+      "community": 6,
+      "norm_label": "framer-motion"
+    },
+    {
+      "label": "gsap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "id": "jsecology_package_dependencies_gsap",
+      "community": 6,
+      "norm_label": "gsap"
+    },
+    {
+      "label": "next",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "id": "jsecology_package_dependencies_next",
+      "community": 6,
+      "norm_label": "next"
+    },
+    {
+      "label": "react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "id": "jsecology_package_dependencies_react",
+      "community": 6,
+      "norm_label": "react"
+    },
+    {
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "id": "jsecology_package_dependencies_react_dom",
+      "community": 6,
+      "norm_label": "react-dom"
+    },
+    {
+      "label": "react-hook-form",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "id": "jsecology_package_dependencies_react_hook_form",
+      "community": 6,
+      "norm_label": "react-hook-form"
+    },
+    {
+      "label": "three",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "id": "jsecology_package_dependencies_three",
+      "community": 6,
+      "norm_label": "three"
+    },
+    {
+      "label": "zod",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "id": "jsecology_package_dependencies_zod",
+      "community": 6,
+      "norm_label": "zod"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "id": "jsecology_package_devdependencies",
+      "community": 2,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@types/animejs",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "id": "jsecology_package_devdependencies_types_animejs",
+      "community": 2,
+      "norm_label": "@types/animejs"
+    },
+    {
+      "label": "@types/node",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "id": "jsecology_package_devdependencies_types_node",
+      "community": 2,
+      "norm_label": "@types/node"
+    },
+    {
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L31",
+      "id": "jsecology_package_devdependencies_types_react",
+      "community": 2,
+      "norm_label": "@types/react"
+    },
+    {
+      "label": "@types/react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L32",
+      "id": "jsecology_package_devdependencies_types_react_dom",
+      "community": 2,
+      "norm_label": "@types/react-dom"
+    },
+    {
+      "label": "@types/three",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L33",
+      "id": "jsecology_package_devdependencies_types_three",
+      "community": 2,
+      "norm_label": "@types/three"
+    },
+    {
+      "label": "autoprefixer",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L34",
+      "id": "jsecology_package_devdependencies_autoprefixer",
+      "community": 2,
+      "norm_label": "autoprefixer"
+    },
+    {
+      "label": "cross-env",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L35",
+      "id": "jsecology_package_devdependencies_cross_env",
+      "community": 2,
+      "norm_label": "cross-env"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L36",
+      "id": "jsecology_package_devdependencies_eslint",
+      "community": 2,
+      "norm_label": "eslint"
+    },
+    {
+      "label": "eslint-config-next",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L37",
+      "id": "jsecology_package_devdependencies_eslint_config_next",
+      "community": 2,
+      "norm_label": "eslint-config-next"
+    },
+    {
+      "label": "postcss",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L38",
+      "id": "jsecology_package_devdependencies_postcss",
+      "community": 2,
+      "norm_label": "postcss"
+    },
+    {
+      "label": "tailwindcss",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L39",
+      "id": "jsecology_package_devdependencies_tailwindcss",
+      "community": 2,
+      "norm_label": "tailwindcss"
+    },
+    {
+      "label": "typescript",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L40",
+      "id": "jsecology_package_devdependencies_typescript",
+      "community": 2,
+      "norm_label": "typescript"
+    },
+    {
+      "label": "postcss.config.mjs",
+      "file_type": "code",
+      "source_file": "postcss.config.mjs",
+      "source_location": "L1",
+      "id": "postcss_config_mjs",
+      "community": 20,
+      "norm_label": "postcss.config.mjs"
+    },
+    {
+      "label": "config",
+      "file_type": "code",
+      "source_file": "postcss.config.mjs",
+      "source_location": "L2",
+      "id": "jsecology_postcss_config_config",
+      "community": 20,
+      "norm_label": "config"
+    },
+    {
+      "label": "tailwind.config.ts",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L1",
+      "id": "tailwind_config_ts",
+      "community": 22,
+      "norm_label": "tailwind.config.ts"
+    },
+    {
+      "label": "config",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L3",
+      "id": "jsecology_tailwind_config_config",
+      "community": 22,
+      "norm_label": "config"
+    },
+    {
+      "label": "tsconfig.json",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "id": "tsconfig_json",
+      "community": 3,
+      "norm_label": "tsconfig.json"
+    },
+    {
+      "label": "compilerOptions",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L2",
+      "id": "jsecology_tsconfig_compileroptions",
+      "community": 3,
+      "norm_label": "compileroptions"
+    },
+    {
+      "label": "target",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L3",
+      "id": "jsecology_tsconfig_compileroptions_target",
+      "community": 3,
+      "norm_label": "target"
+    },
+    {
+      "label": "lib",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L4",
+      "id": "jsecology_tsconfig_compileroptions_lib",
+      "community": 3,
+      "norm_label": "lib"
+    },
+    {
+      "label": "allowJs",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L5",
+      "id": "jsecology_tsconfig_compileroptions_allowjs",
+      "community": 3,
+      "norm_label": "allowjs"
+    },
+    {
+      "label": "skipLibCheck",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L6",
+      "id": "jsecology_tsconfig_compileroptions_skiplibcheck",
+      "community": 3,
+      "norm_label": "skiplibcheck"
+    },
+    {
+      "label": "strict",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L7",
+      "id": "jsecology_tsconfig_compileroptions_strict",
+      "community": 3,
+      "norm_label": "strict"
+    },
+    {
+      "label": "noEmit",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L8",
+      "id": "jsecology_tsconfig_compileroptions_noemit",
+      "community": 3,
+      "norm_label": "noemit"
+    },
+    {
+      "label": "esModuleInterop",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L9",
+      "id": "jsecology_tsconfig_compileroptions_esmoduleinterop",
+      "community": 3,
+      "norm_label": "esmoduleinterop"
+    },
+    {
+      "label": "module",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L10",
+      "id": "jsecology_tsconfig_compileroptions_module",
+      "community": 3,
+      "norm_label": "module"
+    },
+    {
+      "label": "moduleResolution",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L11",
+      "id": "jsecology_tsconfig_compileroptions_moduleresolution",
+      "community": 3,
+      "norm_label": "moduleresolution"
+    },
+    {
+      "label": "resolveJsonModule",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L12",
+      "id": "jsecology_tsconfig_compileroptions_resolvejsonmodule",
+      "community": 3,
+      "norm_label": "resolvejsonmodule"
+    },
+    {
+      "label": "isolatedModules",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L13",
+      "id": "jsecology_tsconfig_compileroptions_isolatedmodules",
+      "community": 3,
+      "norm_label": "isolatedmodules"
+    },
+    {
+      "label": "jsx",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L14",
+      "id": "jsecology_tsconfig_compileroptions_jsx",
+      "community": 3,
+      "norm_label": "jsx"
+    },
+    {
+      "label": "incremental",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L15",
+      "id": "jsecology_tsconfig_compileroptions_incremental",
+      "community": 3,
+      "norm_label": "incremental"
+    },
+    {
+      "label": "plugins",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L16",
+      "id": "jsecology_tsconfig_compileroptions_plugins",
+      "community": 3,
+      "norm_label": "plugins"
+    },
+    {
+      "label": "paths",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L17",
+      "id": "jsecology_tsconfig_compileroptions_paths",
+      "community": 3,
+      "norm_label": "paths"
+    },
+    {
+      "label": "@/*",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L18",
+      "id": "jsecology_tsconfig_paths",
+      "community": 3,
+      "norm_label": "@/*"
+    },
+    {
+      "label": "include",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L21",
+      "id": "jsecology_tsconfig_include",
+      "community": 3,
+      "norm_label": "include"
+    },
+    {
+      "label": "exclude",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L22",
+      "id": "jsecology_tsconfig_exclude",
+      "community": 3,
+      "norm_label": "exclude"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L1",
+      "id": "src_app_layout_tsx",
+      "community": 4,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "dmSans",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L9",
+      "id": "app_layout_dmsans",
+      "community": 4,
+      "norm_label": "dmsans"
+    },
+    {
+      "label": "sourceSans",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L16",
+      "id": "app_layout_sourcesans",
+      "community": 4,
+      "norm_label": "sourcesans"
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L27",
+      "id": "app_layout_rootlayout",
+      "community": 4,
+      "norm_label": "rootlayout()"
+    },
+    {
+      "label": "not-found.tsx",
+      "file_type": "code",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L1",
+      "id": "src_app_not_found_tsx",
+      "community": 0,
+      "norm_label": "not-found.tsx"
+    },
+    {
+      "label": "NotFound()",
+      "file_type": "code",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L6",
+      "id": "app_not_found_notfound",
+      "community": 7,
+      "norm_label": "notfound()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_page_tsx",
+      "community": 0,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "HomePage()",
+      "file_type": "code",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L10",
+      "id": "app_page_homepage",
+      "community": 0,
+      "norm_label": "homepage()"
+    },
+    {
+      "label": "robots.ts",
+      "file_type": "code",
+      "source_file": "src/app/robots.ts",
+      "source_location": "L1",
+      "id": "src_app_robots_ts",
+      "community": 1,
+      "norm_label": "robots.ts"
+    },
+    {
+      "label": "robots()",
+      "file_type": "code",
+      "source_file": "src/app/robots.ts",
+      "source_location": "L4",
+      "id": "app_robots_robots",
+      "community": 1,
+      "norm_label": "robots()"
+    },
+    {
+      "label": "sitemap.ts",
+      "file_type": "code",
+      "source_file": "src/app/sitemap.ts",
+      "source_location": "L1",
+      "id": "src_app_sitemap_ts",
+      "community": 1,
+      "norm_label": "sitemap.ts"
+    },
+    {
+      "label": "sitemap()",
+      "file_type": "code",
+      "source_file": "src/app/sitemap.ts",
+      "source_location": "L4",
+      "id": "app_sitemap_sitemap",
+      "community": 1,
+      "norm_label": "sitemap()"
+    },
+    {
+      "label": "template.tsx",
+      "file_type": "code",
+      "source_file": "src/app/template.tsx",
+      "source_location": "L1",
+      "id": "src_app_template_tsx",
+      "community": 17,
+      "norm_label": "template.tsx"
+    },
+    {
+      "label": "Template()",
+      "file_type": "code",
+      "source_file": "src/app/template.tsx",
+      "source_location": "L3",
+      "id": "app_template_template",
+      "community": 17,
+      "norm_label": "template()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_contacto_page_tsx",
+      "community": 0,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L8",
+      "id": "contacto_page_metadata",
+      "community": 0,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "ContactoPage()",
+      "file_type": "code",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L14",
+      "id": "contacto_page_contactopage",
+      "community": 0,
+      "norm_label": "contactopage()"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "src/app/diagnostico-gratuito/layout.tsx",
+      "source_location": "L1",
+      "id": "src_app_diagnostico_gratuito_layout_tsx",
+      "community": 12,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "src/app/diagnostico-gratuito/layout.tsx",
+      "source_location": "L3",
+      "id": "diagnostico_gratuito_layout_metadata",
+      "community": 12,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "DiagnosticoLayout()",
+      "file_type": "code",
+      "source_file": "src/app/diagnostico-gratuito/layout.tsx",
+      "source_location": "L9",
+      "id": "diagnostico_gratuito_layout_diagnosticolayout",
+      "community": 12,
+      "norm_label": "diagnosticolayout()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_diagnostico_gratuito_page_tsx",
+      "community": 0,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "DiagnosticoGratuitoPage()",
+      "file_type": "code",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L9",
+      "id": "diagnostico_gratuito_page_diagnosticogratuitopage",
+      "community": 0,
+      "norm_label": "diagnosticogratuitopage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_faq_page_tsx",
+      "community": 4,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L7",
+      "id": "faq_page_metadata",
+      "community": 4,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "FaqPage()",
+      "file_type": "code",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L13",
+      "id": "faq_page_faqpage",
+      "community": 4,
+      "norm_label": "faqpage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_nosotros_page_tsx",
+      "community": 1,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L16",
+      "id": "nosotros_page_metadata",
+      "community": 1,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "NosotrosPage()",
+      "file_type": "code",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L22",
+      "id": "nosotros_page_nosotrospage",
+      "community": 1,
+      "norm_label": "nosotrospage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_reviews_page_tsx",
+      "community": 8,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L7",
+      "id": "reviews_page_metadata",
+      "community": 8,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "ReviewsPage()",
+      "file_type": "code",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L13",
+      "id": "reviews_page_reviewspage",
+      "community": 8,
+      "norm_label": "reviewspage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_servicios_page_tsx",
+      "community": 1,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L6",
+      "id": "servicios_page_metadata",
+      "community": 1,
+      "norm_label": "metadata"
+    },
+    {
+      "label": "ServiciosPage()",
+      "file_type": "code",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L12",
+      "id": "servicios_page_serviciospage",
+      "community": 1,
+      "norm_label": "serviciospage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L1",
+      "id": "src_app_servicios_slug_page_tsx",
+      "community": 7,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L12",
+      "id": "slug_page_props",
+      "community": 7,
+      "norm_label": "props"
+    },
+    {
+      "label": "generateStaticParams()",
+      "file_type": "code",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L16",
+      "id": "slug_page_generatestaticparams",
+      "community": 7,
+      "norm_label": "generatestaticparams()"
+    },
+    {
+      "label": "generateMetadata()",
+      "file_type": "code",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L20",
+      "id": "slug_page_generatemetadata",
+      "community": 7,
+      "norm_label": "generatemetadata()"
+    },
+    {
+      "label": "ServiceDetailPage()",
+      "file_type": "code",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L32",
+      "id": "slug_page_servicedetailpage",
+      "community": 7,
+      "norm_label": "servicedetailpage()"
+    },
+    {
+      "label": "ContactParticles.tsx",
+      "file_type": "code",
+      "source_file": "src/components/contact/ContactParticles.tsx",
+      "source_location": "L1",
+      "id": "src_components_contact_contactparticles_tsx",
+      "community": 13,
+      "norm_label": "contactparticles.tsx"
+    },
+    {
+      "label": "ConnectionLines()",
+      "file_type": "code",
+      "source_file": "src/components/contact/ContactParticles.tsx",
+      "source_location": "L7",
+      "id": "contact_contactparticles_connectionlines",
+      "community": 13,
+      "norm_label": "connectionlines()"
+    },
+    {
+      "label": "ContactParticles()",
+      "file_type": "code",
+      "source_file": "src/components/contact/ContactParticles.tsx",
+      "source_location": "L56",
+      "id": "contact_contactparticles_contactparticles",
+      "community": 13,
+      "norm_label": "contactparticles()"
+    },
+    {
+      "label": "OilParticles.tsx",
+      "file_type": "code",
+      "source_file": "src/components/diagnostico/OilParticles.tsx",
+      "source_location": "L1",
+      "id": "src_components_diagnostico_oilparticles_tsx",
+      "community": 14,
+      "norm_label": "oilparticles.tsx"
+    },
+    {
+      "label": "OilBubbles()",
+      "file_type": "code",
+      "source_file": "src/components/diagnostico/OilParticles.tsx",
+      "source_location": "L7",
+      "id": "diagnostico_oilparticles_oilbubbles",
+      "community": 14,
+      "norm_label": "oilbubbles()"
+    },
+    {
+      "label": "OilParticles()",
+      "file_type": "code",
+      "source_file": "src/components/diagnostico/OilParticles.tsx",
+      "source_location": "L60",
+      "id": "diagnostico_oilparticles_oilparticles",
+      "community": 14,
+      "norm_label": "oilparticles()"
+    },
+    {
+      "label": "FaqAccordion.tsx",
+      "file_type": "code",
+      "source_file": "src/components/faq/FaqAccordion.tsx",
+      "source_location": "L1",
+      "id": "src_components_faq_faqaccordion_tsx",
+      "community": 4,
+      "norm_label": "faqaccordion.tsx"
+    },
+    {
+      "label": "FaqAccordion()",
+      "file_type": "code",
+      "source_file": "src/components/faq/FaqAccordion.tsx",
+      "source_location": "L8",
+      "id": "faq_faqaccordion_faqaccordion",
+      "community": 4,
+      "norm_label": "faqaccordion()"
+    },
+    {
+      "label": "LeadForm.tsx",
+      "file_type": "code",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L1",
+      "id": "src_components_forms_leadform_tsx",
+      "community": 0,
+      "norm_label": "leadform.tsx"
+    },
+    {
+      "label": "leadSchema",
+      "file_type": "code",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L11",
+      "id": "forms_leadform_leadschema",
+      "community": 0,
+      "norm_label": "leadschema"
+    },
+    {
+      "label": "LeadFormData",
+      "file_type": "code",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L19",
+      "id": "forms_leadform_leadformdata",
+      "community": 0,
+      "norm_label": "leadformdata"
+    },
+    {
+      "label": "LeadFormProps",
+      "file_type": "code",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L21",
+      "id": "forms_leadform_leadformprops",
+      "community": 0,
+      "norm_label": "leadformprops"
+    },
+    {
+      "label": "MagneticInput()",
+      "file_type": "code",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L28",
+      "id": "forms_leadform_magneticinput",
+      "community": 0,
+      "norm_label": "magneticinput()"
+    },
+    {
+      "label": "LeadForm()",
+      "file_type": "code",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L89",
+      "id": "forms_leadform_leadform",
+      "community": 0,
+      "norm_label": "leadform()"
+    },
+    {
+      "label": "AboutSnippet.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_aboutsnippet_tsx",
+      "community": 0,
+      "norm_label": "aboutsnippet.tsx"
+    },
+    {
+      "label": "AboutSnippet()",
+      "file_type": "code",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L7",
+      "id": "home_aboutsnippet_aboutsnippet",
+      "community": 0,
+      "norm_label": "aboutsnippet()"
+    },
+    {
+      "label": "ClientsLogos.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_clientslogos_tsx",
+      "community": 8,
+      "norm_label": "clientslogos.tsx"
+    },
+    {
+      "label": "ClientsLogosProps",
+      "file_type": "code",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L9",
+      "id": "home_clientslogos_clientslogosprops",
+      "community": 8,
+      "norm_label": "clientslogosprops"
+    },
+    {
+      "label": "ClientsLogos()",
+      "file_type": "code",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L15",
+      "id": "home_clientslogos_clientslogos",
+      "community": 8,
+      "norm_label": "clientslogos()"
+    },
+    {
+      "label": "HeroCanvas.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_herocanvas_tsx",
+      "community": 9,
+      "norm_label": "herocanvas.tsx"
+    },
+    {
+      "label": "MagneticParticles()",
+      "file_type": "code",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L8",
+      "id": "home_herocanvas_magneticparticles",
+      "community": 9,
+      "norm_label": "magneticparticles()"
+    },
+    {
+      "label": "AbstractTransformer()",
+      "file_type": "code",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L85",
+      "id": "home_herocanvas_abstracttransformer",
+      "community": 9,
+      "norm_label": "abstracttransformer()"
+    },
+    {
+      "label": "EnergyLines()",
+      "file_type": "code",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L161",
+      "id": "home_herocanvas_energylines",
+      "community": 9,
+      "norm_label": "energylines()"
+    },
+    {
+      "label": "Scene()",
+      "file_type": "code",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L188",
+      "id": "home_herocanvas_scene",
+      "community": 9,
+      "norm_label": "scene()"
+    },
+    {
+      "label": "HeroCanvas()",
+      "file_type": "code",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L203",
+      "id": "home_herocanvas_herocanvas",
+      "community": 9,
+      "norm_label": "herocanvas()"
+    },
+    {
+      "label": "LeadMagnetSection.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/LeadMagnetSection.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_leadmagnetsection_tsx",
+      "community": 0,
+      "norm_label": "leadmagnetsection.tsx"
+    },
+    {
+      "label": "LeadMagnetSection()",
+      "file_type": "code",
+      "source_file": "src/components/home/LeadMagnetSection.tsx",
+      "source_location": "L4",
+      "id": "home_leadmagnetsection_leadmagnetsection",
+      "community": 0,
+      "norm_label": "leadmagnetsection()"
+    },
+    {
+      "label": "ScrollVideoHero.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_scrollvideohero_tsx",
+      "community": 5,
+      "norm_label": "scrollvideohero.tsx"
+    },
+    {
+      "label": "ScrollVideoHero()",
+      "file_type": "code",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L19",
+      "id": "home_scrollvideohero_scrollvideohero",
+      "community": 5,
+      "norm_label": "scrollvideohero()"
+    },
+    {
+      "label": "ServicesBento.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_servicesbento_tsx",
+      "community": 1,
+      "norm_label": "servicesbento.tsx"
+    },
+    {
+      "label": "ServicesBento()",
+      "file_type": "code",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L9",
+      "id": "home_servicesbento_servicesbento",
+      "community": 0,
+      "norm_label": "servicesbento()"
+    },
+    {
+      "label": "SocialProof.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_socialproof_tsx",
+      "community": 8,
+      "norm_label": "socialproof.tsx"
+    },
+    {
+      "label": "SocialProof()",
+      "file_type": "code",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L5",
+      "id": "home_socialproof_socialproof",
+      "community": 0,
+      "norm_label": "socialproof()"
+    },
+    {
+      "label": "TransformerAssembly.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_transformerassembly_tsx",
+      "community": 5,
+      "norm_label": "transformerassembly.tsx"
+    },
+    {
+      "label": "ComponentPart",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L15",
+      "id": "home_transformerassembly_componentpart",
+      "community": 5,
+      "norm_label": "componentpart"
+    },
+    {
+      "label": "PARTS",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L25",
+      "id": "home_transformerassembly_parts",
+      "community": 5,
+      "norm_label": "parts"
+    },
+    {
+      "label": "PHASES",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L125",
+      "id": "home_transformerassembly_phases",
+      "community": 5,
+      "norm_label": "phases"
+    },
+    {
+      "label": "PartMesh()",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L127",
+      "id": "home_transformerassembly_partmesh",
+      "community": 5,
+      "norm_label": "partmesh()"
+    },
+    {
+      "label": "EnergyShader()",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L279",
+      "id": "home_transformerassembly_energyshader",
+      "community": 5,
+      "norm_label": "energyshader()"
+    },
+    {
+      "label": "TransformerModel()",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L296",
+      "id": "home_transformerassembly_transformermodel",
+      "community": 5,
+      "norm_label": "transformermodel()"
+    },
+    {
+      "label": "Loader()",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L338",
+      "id": "home_transformerassembly_loader",
+      "community": 5,
+      "norm_label": "loader()"
+    },
+    {
+      "label": "TransformerAssembly()",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L357",
+      "id": "home_transformerassembly_transformerassembly",
+      "community": 5,
+      "norm_label": "transformerassembly()"
+    },
+    {
+      "label": "TransformerEnergyShowcase.tsx",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L1",
+      "id": "src_components_home_transformerenergyshowcase_tsx",
+      "community": 5,
+      "norm_label": "transformerenergyshowcase.tsx"
+    },
+    {
+      "label": "Flash",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L12",
+      "id": "home_transformerenergyshowcase_flash",
+      "community": 5,
+      "norm_label": "flash"
+    },
+    {
+      "label": "drawLightning()",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L21",
+      "id": "home_transformerenergyshowcase_drawlightning",
+      "community": 5,
+      "norm_label": "drawlightning()"
+    },
+    {
+      "label": "TransformerEnergyShowcase()",
+      "file_type": "code",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L58",
+      "id": "home_transformerenergyshowcase_transformerenergyshowcase",
+      "community": 5,
+      "norm_label": "transformerenergyshowcase()"
+    },
+    {
+      "label": "Footer.tsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L1",
+      "id": "src_components_layout_footer_tsx",
+      "community": 1,
+      "norm_label": "footer.tsx"
+    },
+    {
+      "label": "Footer()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L9",
+      "id": "layout_footer_footer",
+      "community": 4,
+      "norm_label": "footer()"
+    },
+    {
+      "label": "Navbar.tsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L1",
+      "id": "src_components_layout_navbar_tsx",
+      "community": 0,
+      "norm_label": "navbar.tsx"
+    },
+    {
+      "label": "Navbar()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L12",
+      "id": "layout_navbar_navbar",
+      "community": 0,
+      "norm_label": "navbar()"
+    },
+    {
+      "label": "PageTransition.tsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/PageTransition.tsx",
+      "source_location": "L1",
+      "id": "src_components_layout_pagetransition_tsx",
+      "community": 10,
+      "norm_label": "pagetransition.tsx"
+    },
+    {
+      "label": "PageTransitionProps",
+      "file_type": "code",
+      "source_file": "src/components/layout/PageTransition.tsx",
+      "source_location": "L6",
+      "id": "layout_pagetransition_pagetransitionprops",
+      "community": 10,
+      "norm_label": "pagetransitionprops"
+    },
+    {
+      "label": "PageTransition()",
+      "file_type": "code",
+      "source_file": "src/components/layout/PageTransition.tsx",
+      "source_location": "L10",
+      "id": "layout_pagetransition_pagetransition",
+      "community": 10,
+      "norm_label": "pagetransition()"
+    },
+    {
+      "label": "Providers.tsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/Providers.tsx",
+      "source_location": "L1",
+      "id": "src_components_layout_providers_tsx",
+      "community": 10,
+      "norm_label": "providers.tsx"
+    },
+    {
+      "label": "Providers()",
+      "file_type": "code",
+      "source_file": "src/components/layout/Providers.tsx",
+      "source_location": "L8",
+      "id": "layout_providers_providers",
+      "community": 10,
+      "norm_label": "providers()"
+    },
+    {
+      "label": "ThemeToggle.tsx",
+      "file_type": "code",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L1",
+      "id": "src_components_layout_themetoggle_tsx",
+      "community": 0,
+      "norm_label": "themetoggle.tsx"
+    },
+    {
+      "label": "Theme",
+      "file_type": "code",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L5",
+      "id": "layout_themetoggle_theme",
+      "community": 0,
+      "norm_label": "theme"
+    },
+    {
+      "label": "getStoredTheme()",
+      "file_type": "code",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L7",
+      "id": "layout_themetoggle_getstoredtheme",
+      "community": 0,
+      "norm_label": "getstoredtheme()"
+    },
+    {
+      "label": "applyTheme()",
+      "file_type": "code",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L12",
+      "id": "layout_themetoggle_applytheme",
+      "community": 0,
+      "norm_label": "applytheme()"
+    },
+    {
+      "label": "ThemeToggle()",
+      "file_type": "code",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L19",
+      "id": "layout_themetoggle_themetoggle",
+      "community": 0,
+      "norm_label": "themetoggle()"
+    },
+    {
+      "label": "CorporateTimeline.tsx",
+      "file_type": "code",
+      "source_file": "src/components/nosotros/CorporateTimeline.tsx",
+      "source_location": "L1",
+      "id": "src_components_nosotros_corporatetimeline_tsx",
+      "community": 1,
+      "norm_label": "corporatetimeline.tsx"
+    },
+    {
+      "label": "CorporateTimeline()",
+      "file_type": "code",
+      "source_file": "src/components/nosotros/CorporateTimeline.tsx",
+      "source_location": "L7",
+      "id": "nosotros_corporatetimeline_corporatetimeline",
+      "community": 1,
+      "norm_label": "corporatetimeline()"
+    },
+    {
+      "label": "ReviewsGrid.tsx",
+      "file_type": "code",
+      "source_file": "src/components/reviews/ReviewsGrid.tsx",
+      "source_location": "L1",
+      "id": "src_components_reviews_reviewsgrid_tsx",
+      "community": 8,
+      "norm_label": "reviewsgrid.tsx"
+    },
+    {
+      "label": "ReviewsGrid()",
+      "file_type": "code",
+      "source_file": "src/components/reviews/ReviewsGrid.tsx",
+      "source_location": "L7",
+      "id": "reviews_reviewsgrid_reviewsgrid",
+      "community": 8,
+      "norm_label": "reviewsgrid()"
+    },
+    {
+      "label": "ProcessDiagram.tsx",
+      "file_type": "code",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L1",
+      "id": "src_components_services_processdiagram_tsx",
+      "community": 7,
+      "norm_label": "processdiagram.tsx"
+    },
+    {
+      "label": "ProcessStep",
+      "file_type": "code",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L6",
+      "id": "services_processdiagram_processstep",
+      "community": 7,
+      "norm_label": "processstep"
+    },
+    {
+      "label": "ProcessDiagramProps",
+      "file_type": "code",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L12",
+      "id": "services_processdiagram_processdiagramprops",
+      "community": 7,
+      "norm_label": "processdiagramprops"
+    },
+    {
+      "label": "ProcessDiagram()",
+      "file_type": "code",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L16",
+      "id": "services_processdiagram_processdiagram",
+      "community": 7,
+      "norm_label": "processdiagram()"
+    },
+    {
+      "label": "ServiceIconBurst.tsx",
+      "file_type": "code",
+      "source_file": "src/components/services/ServiceIconBurst.tsx",
+      "source_location": "L1",
+      "id": "src_components_services_serviceiconburst_tsx",
+      "community": 7,
+      "norm_label": "serviceiconburst.tsx"
+    },
+    {
+      "label": "ServiceIconBurstProps",
+      "file_type": "code",
+      "source_file": "src/components/services/ServiceIconBurst.tsx",
+      "source_location": "L5",
+      "id": "services_serviceiconburst_serviceiconburstprops",
+      "community": 7,
+      "norm_label": "serviceiconburstprops"
+    },
+    {
+      "label": "ServiceIconBurst()",
+      "file_type": "code",
+      "source_file": "src/components/services/ServiceIconBurst.tsx",
+      "source_location": "L10",
+      "id": "services_serviceiconburst_serviceiconburst",
+      "community": 7,
+      "norm_label": "serviceiconburst()"
+    },
+    {
+      "label": "ServicesGrid.tsx",
+      "file_type": "code",
+      "source_file": "src/components/servicios/ServicesGrid.tsx",
+      "source_location": "L1",
+      "id": "src_components_servicios_servicesgrid_tsx",
+      "community": 1,
+      "norm_label": "servicesgrid.tsx"
+    },
+    {
+      "label": "ServicesGrid()",
+      "file_type": "code",
+      "source_file": "src/components/servicios/ServicesGrid.tsx",
+      "source_location": "L9",
+      "id": "servicios_servicesgrid_servicesgrid",
+      "community": 1,
+      "norm_label": "servicesgrid()"
+    },
+    {
+      "label": "Button.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L1",
+      "id": "src_components_ui_button_tsx",
+      "community": 0,
+      "norm_label": "button.tsx"
+    },
+    {
+      "label": "ButtonProps",
+      "file_type": "code",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L4",
+      "id": "ui_button_buttonprops",
+      "community": 0,
+      "norm_label": "buttonprops"
+    },
+    {
+      "label": "Button",
+      "file_type": "code",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L9",
+      "id": "ui_button_button",
+      "community": 0,
+      "norm_label": "button"
+    },
+    {
+      "label": "Container.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L1",
+      "id": "src_components_ui_container_tsx",
+      "community": 0,
+      "norm_label": "container.tsx"
+    },
+    {
+      "label": "ContainerProps",
+      "file_type": "code",
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L4",
+      "id": "ui_container_containerprops",
+      "community": 0,
+      "norm_label": "containerprops"
+    },
+    {
+      "label": "Container()",
+      "file_type": "code",
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L10",
+      "id": "ui_container_container",
+      "community": 0,
+      "norm_label": "container()"
+    },
+    {
+      "label": "LoadingFallback.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/LoadingFallback.tsx",
+      "source_location": "L1",
+      "id": "src_components_ui_loadingfallback_tsx",
+      "community": 16,
+      "norm_label": "loadingfallback.tsx"
+    },
+    {
+      "label": "LoadingFallbackProps",
+      "file_type": "code",
+      "source_file": "src/components/ui/LoadingFallback.tsx",
+      "source_location": "L1",
+      "id": "ui_loadingfallback_loadingfallbackprops",
+      "community": 16,
+      "norm_label": "loadingfallbackprops"
+    },
+    {
+      "label": "LoadingFallback()",
+      "file_type": "code",
+      "source_file": "src/components/ui/LoadingFallback.tsx",
+      "source_location": "L6",
+      "id": "ui_loadingfallback_loadingfallback",
+      "community": 16,
+      "norm_label": "loadingfallback()"
+    },
+    {
+      "label": "NotFoundAnimation.tsx",
+      "file_type": "code",
+      "source_file": "src/components/ui/NotFoundAnimation.tsx",
+      "source_location": "L1",
+      "id": "src_components_ui_notfoundanimation_tsx",
+      "community": 15,
+      "norm_label": "notfoundanimation.tsx"
+    },
+    {
+      "label": "ShortCircuitTransformer()",
+      "file_type": "code",
+      "source_file": "src/components/ui/NotFoundAnimation.tsx",
+      "source_location": "L7",
+      "id": "ui_notfoundanimation_shortcircuittransformer",
+      "community": 15,
+      "norm_label": "shortcircuittransformer()"
+    },
+    {
+      "label": "NotFoundAnimation()",
+      "file_type": "code",
+      "source_file": "src/components/ui/NotFoundAnimation.tsx",
+      "source_location": "L36",
+      "id": "ui_notfoundanimation_notfoundanimation",
+      "community": 15,
+      "norm_label": "notfoundanimation()"
+    },
+    {
+      "label": "data.ts",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L1",
+      "id": "src_lib_data_ts",
+      "community": 1,
+      "norm_label": "data.ts"
+    },
+    {
+      "label": "Service",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L1",
+      "id": "lib_data_service",
+      "community": 1,
+      "norm_label": "service"
+    },
+    {
+      "label": "COMPANY",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L13",
+      "id": "lib_data_company",
+      "community": 1,
+      "norm_label": "company"
+    },
+    {
+      "label": "CLIENT_LOGOS",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L40",
+      "id": "lib_data_client_logos",
+      "community": 8,
+      "norm_label": "client_logos"
+    },
+    {
+      "label": "COMPANY_CAPABILITIES",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L50",
+      "id": "lib_data_company_capabilities",
+      "community": 1,
+      "norm_label": "company_capabilities"
+    },
+    {
+      "label": "RECENT_PROJECTS",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L60",
+      "id": "lib_data_recent_projects",
+      "community": 1,
+      "norm_label": "recent_projects"
+    },
+    {
+      "label": "NAV_LINKS",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L81",
+      "id": "lib_data_nav_links",
+      "community": 1,
+      "norm_label": "nav_links"
+    },
+    {
+      "label": "SERVICES",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L90",
+      "id": "lib_data_services",
+      "community": 1,
+      "norm_label": "services"
+    },
+    {
+      "label": "FAQ_ITEMS",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L361",
+      "id": "lib_data_faq_items",
+      "community": 4,
+      "norm_label": "faq_items"
+    },
+    {
+      "label": "TESTIMONIALS",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L394",
+      "id": "lib_data_testimonials",
+      "community": 8,
+      "norm_label": "testimonials"
+    },
+    {
+      "label": "TIMELINE",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L421",
+      "id": "lib_data_timeline",
+      "community": 1,
+      "norm_label": "timeline"
+    },
+    {
+      "label": "getServiceBySlug()",
+      "file_type": "code",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L430",
+      "id": "lib_data_getservicebyslug",
+      "community": 7,
+      "norm_label": "getservicebyslug()"
+    },
+    {
+      "label": "dynamic-imports.tsx",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L1",
+      "id": "src_lib_dynamic_imports_tsx",
+      "community": 0,
+      "norm_label": "dynamic-imports.tsx"
+    },
+    {
+      "label": "loading3d()",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L5",
+      "id": "lib_dynamic_imports_loading3d",
+      "community": 0,
+      "norm_label": "loading3d()"
+    },
+    {
+      "label": "DynamicScrollVideoHero",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L7",
+      "id": "lib_dynamic_imports_dynamicscrollvideohero",
+      "community": 0,
+      "norm_label": "dynamicscrollvideohero"
+    },
+    {
+      "label": "DynamicHeroCanvas",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L13",
+      "id": "lib_dynamic_imports_dynamicherocanvas",
+      "community": 0,
+      "norm_label": "dynamicherocanvas"
+    },
+    {
+      "label": "DynamicTransformerEnergyShowcase",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L18",
+      "id": "lib_dynamic_imports_dynamictransformerenergyshowcase",
+      "community": 0,
+      "norm_label": "dynamictransformerenergyshowcase"
+    },
+    {
+      "label": "DynamicTransformerAssembly",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L26",
+      "id": "lib_dynamic_imports_dynamictransformerassembly",
+      "community": 0,
+      "norm_label": "dynamictransformerassembly"
+    },
+    {
+      "label": "DynamicContactParticles",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L34",
+      "id": "lib_dynamic_imports_dynamiccontactparticles",
+      "community": 0,
+      "norm_label": "dynamiccontactparticles"
+    },
+    {
+      "label": "DynamicOilParticles",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L42",
+      "id": "lib_dynamic_imports_dynamicoilparticles",
+      "community": 0,
+      "norm_label": "dynamicoilparticles"
+    },
+    {
+      "label": "DynamicNotFoundAnimation",
+      "file_type": "code",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L50",
+      "id": "lib_dynamic_imports_dynamicnotfoundanimation",
+      "community": 0,
+      "norm_label": "dynamicnotfoundanimation"
+    },
+    {
+      "label": "gsap-register.ts",
+      "file_type": "code",
+      "source_file": "src/lib/gsap-register.ts",
+      "source_location": "L1",
+      "id": "src_lib_gsap_register_ts",
+      "community": 1,
+      "norm_label": "gsap-register.ts"
+    },
+    {
+      "label": "metadata.ts",
+      "file_type": "code",
+      "source_file": "src/lib/metadata.ts",
+      "source_location": "L1",
+      "id": "src_lib_metadata_ts",
+      "community": 4,
+      "norm_label": "metadata.ts"
+    },
+    {
+      "label": "defaultMetadata",
+      "file_type": "code",
+      "source_file": "src/lib/metadata.ts",
+      "source_location": "L6",
+      "id": "lib_metadata_defaultmetadata",
+      "community": 4,
+      "norm_label": "defaultmetadata"
+    },
+    {
+      "label": "createPageMetadata()",
+      "file_type": "code",
+      "source_file": "src/lib/metadata.ts",
+      "source_location": "L47",
+      "id": "lib_metadata_createpagemetadata",
+      "community": 7,
+      "norm_label": "createpagemetadata()"
+    },
+    {
+      "label": "transformer-phases.ts",
+      "file_type": "code",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L1",
+      "id": "src_lib_transformer_phases_ts",
+      "community": 5,
+      "norm_label": "transformer-phases.ts"
+    },
+    {
+      "label": "TransformerPhase",
+      "file_type": "code",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L1",
+      "id": "lib_transformer_phases_transformerphase",
+      "community": 5,
+      "norm_label": "transformerphase"
+    },
+    {
+      "label": "TRANSFORMER_PHASES",
+      "file_type": "code",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L10",
+      "id": "lib_transformer_phases_transformer_phases",
+      "community": 5,
+      "norm_label": "transformer_phases"
+    },
+    {
+      "label": "getPhaseIndex()",
+      "file_type": "code",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L73",
+      "id": "lib_transformer_phases_getphaseindex",
+      "community": 5,
+      "norm_label": "getphaseindex()"
+    },
+    {
+      "label": "mapScrollToVideoTime()",
+      "file_type": "code",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L81",
+      "id": "lib_transformer_phases_mapscrolltovideotime",
+      "community": 5,
+      "norm_label": "mapscrolltovideotime()"
+    },
+    {
+      "label": "utils.ts",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L1",
+      "id": "src_lib_utils_ts",
+      "community": 0,
+      "norm_label": "utils.ts"
+    },
+    {
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L1",
+      "id": "lib_utils_cn",
+      "community": 0,
+      "norm_label": "cn()"
+    },
+    {
+      "label": "useReducedMotion.ts",
+      "file_type": "code",
+      "source_file": "src/lib/hooks/useReducedMotion.ts",
+      "source_location": "L1",
+      "id": "src_lib_hooks_usereducedmotion_ts",
+      "community": 21,
+      "norm_label": "usereducedmotion.ts"
+    },
+    {
+      "label": "useReducedMotion()",
+      "file_type": "code",
+      "source_file": "src/lib/hooks/useReducedMotion.ts",
+      "source_location": "L3",
+      "id": "hooks_usereducedmotion_usereducedmotion",
+      "community": 21,
+      "norm_label": "usereducedmotion()"
+    },
+    {
+      "label": "json-ld.tsx",
+      "file_type": "code",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L1",
+      "id": "src_lib_seo_json_ld_tsx",
+      "community": 4,
+      "norm_label": "json-ld.tsx"
+    },
+    {
+      "label": "safeJsonStringify()",
+      "file_type": "code",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L3",
+      "id": "seo_json_ld_safejsonstringify",
+      "community": 4,
+      "norm_label": "safejsonstringify()"
+    },
+    {
+      "label": "getOrganizationSchema()",
+      "file_type": "code",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L10",
+      "id": "seo_json_ld_getorganizationschema",
+      "community": 4,
+      "norm_label": "getorganizationschema()"
+    },
+    {
+      "label": "getLocalBusinessSchema()",
+      "file_type": "code",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L30",
+      "id": "seo_json_ld_getlocalbusinessschema",
+      "community": 4,
+      "norm_label": "getlocalbusinessschema()"
+    },
+    {
+      "label": "getFAQSchema()",
+      "file_type": "code",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L46",
+      "id": "seo_json_ld_getfaqschema",
+      "community": 4,
+      "norm_label": "getfaqschema()"
+    },
+    {
+      "label": "getHomeJsonLdGraph()",
+      "file_type": "code",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L58",
+      "id": "seo_json_ld_gethomejsonldgraph",
+      "community": 4,
+      "norm_label": "gethomejsonldgraph()"
+    },
+    {
+      "label": "JsonLdScript()",
+      "file_type": "code",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L76",
+      "id": "seo_json_ld_jsonldscript",
+      "community": 4,
+      "norm_label": "jsonldscript()"
+    },
+    {
+      "label": "modules.d.ts",
+      "file_type": "code",
+      "source_file": "src/types/modules.d.ts",
+      "source_location": "L1",
+      "id": "src_types_modules_d_ts",
+      "community": 11,
+      "norm_label": "modules.d.ts"
+    },
+    {
+      "label": "Burst",
+      "file_type": "code",
+      "source_file": "src/types/modules.d.ts",
+      "source_location": "L2",
+      "id": "types_modules_d_burst",
+      "community": 11,
+      "norm_label": "burst"
+    },
+    {
+      "label": "Html",
+      "file_type": "code",
+      "source_file": "src/types/modules.d.ts",
+      "source_location": "L6",
+      "id": "types_modules_d_html",
+      "community": 11,
+      "norm_label": "html"
+    },
+    {
+      "label": "AnimeParams",
+      "file_type": "code",
+      "source_file": "src/types/modules.d.ts",
+      "source_location": "L13",
+      "id": "types_modules_d_animeparams",
+      "community": 11,
+      "norm_label": "animeparams"
+    },
+    {
+      "label": "metadata",
+      "file_type": "code",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L23",
+      "id": "app_layout_metadata",
+      "community": 23,
+      "norm_label": "metadata"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".eslintrc.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "eslintrc_json",
+      "target": "jsecology_eslintrc_extends",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "next.config.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "next_config_ts",
+      "target": "jsecology_next_config_nextconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "jsecology_package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "jsecology_package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "jsecology_package_private",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "jsecology_package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "jsecology_package_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "jsecology_package_devdependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "jsecology_package_scripts",
+      "target": "jsecology_package_scripts_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "jsecology_package_scripts",
+      "target": "jsecology_package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "jsecology_package_scripts",
+      "target": "jsecology_package_scripts_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "jsecology_package_scripts",
+      "target": "jsecology_package_scripts_lint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_hookform_resolvers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_mojs_core",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_react_three_drei",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_react_three_fiber",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_theatre_core",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_theatre_studio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_animejs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_framer_motion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_gsap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_next",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_react_hook_form",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_three",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "jsecology_package_dependencies",
+      "target": "jsecology_package_dependencies_zod",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_types_animejs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_types_node",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_types_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_types_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_types_three",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_autoprefixer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_cross_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_eslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_eslint_config_next",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_postcss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_tailwindcss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "jsecology_package_devdependencies",
+      "target": "jsecology_package_devdependencies_typescript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "postcss.config.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "postcss_config_mjs",
+      "target": "jsecology_postcss_config_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tailwind_config_ts",
+      "target": "jsecology_tailwind_config_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tsconfig_json",
+      "target": "jsecology_tsconfig_compileroptions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tsconfig_json",
+      "target": "jsecology_tsconfig_include",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tsconfig_json",
+      "target": "jsecology_tsconfig_exclude",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_lib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_allowjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_skiplibcheck",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_strict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_noemit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_esmoduleinterop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_module",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_moduleresolution",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_resolvejsonmodule",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_isolatedmodules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_incremental",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_plugins",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions",
+      "target": "jsecology_tsconfig_compileroptions_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tsconfig.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "jsecology_tsconfig_compileroptions_paths",
+      "target": "jsecology_tsconfig_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "src_components_layout_navbar_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "layout_navbar_navbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "src_components_layout_footer_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "layout_footer_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "src_lib_metadata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "lib_metadata_defaultmetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "src_lib_seo_json_ld_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "seo_json_ld_gethomejsonldgraph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "seo_json_ld_jsonldscript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "app_layout_dmsans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "app_layout_sourcesans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "src_app_layout_tsx",
+      "target": "app_layout_rootlayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/layout.tsx",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "app_layout_rootlayout",
+      "target": "seo_json_ld_gethomejsonldgraph"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_app_not_found_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_app_not_found_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_not_found_tsx",
+      "target": "src_components_ui_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_not_found_tsx",
+      "target": "ui_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_not_found_tsx",
+      "target": "src_lib_dynamic_imports_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_not_found_tsx",
+      "target": "lib_dynamic_imports_dynamicnotfoundanimation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/not-found.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_not_found_tsx",
+      "target": "app_not_found_notfound",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "slug_page_servicedetailpage",
+      "target": "app_not_found_notfound"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "src_components_home_aboutsnippet_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "home_aboutsnippet_aboutsnippet",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "src_components_home_leadmagnetsection_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "home_leadmagnetsection_leadmagnetsection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "src_components_home_socialproof_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "home_socialproof_socialproof",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "src_components_home_servicesbento_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "home_servicesbento_servicesbento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "src_lib_dynamic_imports_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "lib_dynamic_imports_dynamicscrollvideohero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "lib_dynamic_imports_dynamictransformerenergyshowcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_app_page_tsx",
+      "target": "app_page_homepage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/robots.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_robots_ts",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/robots.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_robots_ts",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/robots.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_robots_ts",
+      "target": "app_robots_robots",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/sitemap.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_sitemap_ts",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/sitemap.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_sitemap_ts",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/sitemap.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_sitemap_ts",
+      "target": "lib_data_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/sitemap.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_sitemap_ts",
+      "target": "app_sitemap_sitemap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/template.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_template_tsx",
+      "target": "app_template_template",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "src_lib_metadata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "lib_metadata_createpagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "src_components_forms_leadform_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "forms_leadform_leadform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "src_lib_dynamic_imports_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "lib_dynamic_imports_dynamiccontactparticles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "contacto_page_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/contacto/page.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_app_contacto_page_tsx",
+      "target": "contacto_page_contactopage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/layout.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_layout_tsx",
+      "target": "diagnostico_gratuito_layout_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/layout.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_layout_tsx",
+      "target": "diagnostico_gratuito_layout_diagnosticolayout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "src_components_forms_leadform_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "forms_leadform_leadform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "src_lib_dynamic_imports_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "lib_dynamic_imports_dynamicoilparticles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/diagnostico-gratuito/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_app_diagnostico_gratuito_page_tsx",
+      "target": "diagnostico_gratuito_page_diagnosticogratuitopage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "src_lib_metadata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "lib_metadata_createpagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "src_components_faq_faqaccordion_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "faq_faqaccordion_faqaccordion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "src_lib_seo_json_ld_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "seo_json_ld_getfaqschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "seo_json_ld_jsonldscript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "faq_page_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_app_faq_page_tsx",
+      "target": "faq_page_faqpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/faq/page.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "faq_page_faqpage",
+      "target": "seo_json_ld_getfaqschema"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "src_lib_metadata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "lib_metadata_createpagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "lib_data_recent_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "lib_data_company_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "src_components_nosotros_corporatetimeline_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "nosotros_corporatetimeline_corporatetimeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "nosotros_page_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/nosotros/page.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "src_app_nosotros_page_tsx",
+      "target": "nosotros_page_nosotrospage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "src_lib_metadata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "lib_metadata_createpagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "src_components_home_clientslogos_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "home_clientslogos_clientslogos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "src_components_reviews_reviewsgrid_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "reviews_reviewsgrid_reviewsgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "reviews_page_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/reviews/page.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_app_reviews_page_tsx",
+      "target": "reviews_page_reviewspage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "src_lib_metadata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "lib_metadata_createpagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "src_components_servicios_servicesgrid_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "servicios_servicesgrid_servicesgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "servicios_page_metadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/page.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_app_servicios_page_tsx",
+      "target": "servicios_page_serviciospage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "src_lib_metadata_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "lib_metadata_createpagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "lib_data_getservicebyslug",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "lib_data_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "src_components_ui_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "ui_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "src_components_services_serviceiconburst_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "services_serviceiconburst_serviceiconburst",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "src_components_services_processdiagram_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "services_processdiagram_processdiagram",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "slug_page_props",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "slug_page_generatestaticparams",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "slug_page_generatemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "src_app_servicios_slug_page_tsx",
+      "target": "slug_page_servicedetailpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "slug_page_generatemetadata",
+      "target": "lib_data_getservicebyslug"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "slug_page_generatemetadata",
+      "target": "lib_metadata_createpagemetadata"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/servicios/[slug]/page.tsx",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "slug_page_servicedetailpage",
+      "target": "lib_data_getservicebyslug"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/contact/ContactParticles.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_contact_contactparticles_tsx",
+      "target": "contact_contactparticles_connectionlines",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/contact/ContactParticles.tsx",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "src_components_contact_contactparticles_tsx",
+      "target": "contact_contactparticles_contactparticles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/diagnostico/OilParticles.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_diagnostico_oilparticles_tsx",
+      "target": "diagnostico_oilparticles_oilbubbles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/diagnostico/OilParticles.tsx",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "src_components_diagnostico_oilparticles_tsx",
+      "target": "diagnostico_oilparticles_oilparticles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/faq/FaqAccordion.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_faq_faqaccordion_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/faq/FaqAccordion.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_faq_faqaccordion_tsx",
+      "target": "lib_data_faq_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/faq/FaqAccordion.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_faq_faqaccordion_tsx",
+      "target": "src_lib_utils_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/faq/FaqAccordion.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_faq_faqaccordion_tsx",
+      "target": "lib_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/faq/FaqAccordion.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_components_faq_faqaccordion_tsx",
+      "target": "faq_faqaccordion_faqaccordion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "src_components_ui_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "ui_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "src_lib_utils_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "lib_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "forms_leadform_leadschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "forms_leadform_leadformdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "forms_leadform_leadformprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "forms_leadform_magneticinput",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "src_components_forms_leadform_tsx",
+      "target": "forms_leadform_leadform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/LeadMagnetSection.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_components_home_leadmagnetsection_tsx",
+      "target": "src_components_forms_leadform_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/forms/LeadForm.tsx",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "forms_leadform_magneticinput",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/LeadMagnetSection.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_components_home_leadmagnetsection_tsx",
+      "target": "forms_leadform_leadform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_home_aboutsnippet_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_components_home_aboutsnippet_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_components_home_aboutsnippet_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_aboutsnippet_tsx",
+      "target": "src_components_ui_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_aboutsnippet_tsx",
+      "target": "ui_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/AboutSnippet.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_home_aboutsnippet_tsx",
+      "target": "home_aboutsnippet_aboutsnippet",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_clientslogos_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_clientslogos_tsx",
+      "target": "lib_data_client_logos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_home_clientslogos_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_clientslogos_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_clientslogos_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_components_home_clientslogos_tsx",
+      "target": "home_clientslogos_clientslogosprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ClientsLogos.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "src_components_home_clientslogos_tsx",
+      "target": "home_clientslogos_clientslogos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_socialproof_tsx",
+      "target": "src_components_home_clientslogos_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_socialproof_tsx",
+      "target": "home_clientslogos_clientslogos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_components_home_herocanvas_tsx",
+      "target": "home_herocanvas_magneticparticles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "src_components_home_herocanvas_tsx",
+      "target": "home_herocanvas_abstracttransformer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "src_components_home_herocanvas_tsx",
+      "target": "home_herocanvas_energylines",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L188",
+      "weight": 1.0,
+      "source": "src_components_home_herocanvas_tsx",
+      "target": "home_herocanvas_scene",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/HeroCanvas.tsx",
+      "source_location": "L203",
+      "weight": 1.0,
+      "source": "src_components_home_herocanvas_tsx",
+      "target": "home_herocanvas_herocanvas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/LeadMagnetSection.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_home_leadmagnetsection_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/LeadMagnetSection.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_home_leadmagnetsection_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/LeadMagnetSection.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_home_leadmagnetsection_tsx",
+      "target": "home_leadmagnetsection_leadmagnetsection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "src_components_ui_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "ui_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "src_lib_transformer_phases_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "lib_transformer_phases_transformer_phases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "lib_transformer_phases_getphaseindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "lib_transformer_phases_mapscrolltovideotime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ScrollVideoHero.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_components_home_scrollvideohero_tsx",
+      "target": "home_scrollvideohero_scrollvideohero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_servicesbento_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_servicesbento_tsx",
+      "target": "lib_data_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_home_servicesbento_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_servicesbento_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_servicesbento_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/ServicesBento.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_components_home_servicesbento_tsx",
+      "target": "home_servicesbento_servicesbento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_home_socialproof_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_home_socialproof_tsx",
+      "target": "lib_data_testimonials",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_components_home_socialproof_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_components_home_socialproof_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/SocialProof.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_socialproof_tsx",
+      "target": "home_socialproof_socialproof",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "src_lib_transformer_phases_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "lib_transformer_phases_getphaseindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "lib_transformer_phases_transformer_phases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_componentpart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_parts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_phases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L127",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_partmesh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L279",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_energyshader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L296",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_transformermodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L338",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_loader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerAssembly.tsx",
+      "source_location": "L357",
+      "weight": 1.0,
+      "source": "src_components_home_transformerassembly_tsx",
+      "target": "home_transformerassembly_transformerassembly",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "src_lib_transformer_phases_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "lib_transformer_phases_transformer_phases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "home_transformerenergyshowcase_flash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "home_transformerenergyshowcase_drawlightning",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home/TransformerEnergyShowcase.tsx",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "src_components_home_transformerenergyshowcase_tsx",
+      "target": "home_transformerenergyshowcase_transformerenergyshowcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "lib_data_nav_links",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "lib_data_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "src_components_ui_container_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Footer.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_components_layout_footer_tsx",
+      "target": "layout_footer_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "lib_data_nav_links",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "src_lib_utils_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "lib_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "src_components_layout_themetoggle_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "layout_themetoggle_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "src_components_ui_button_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "ui_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_components_layout_navbar_tsx",
+      "target": "layout_navbar_navbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/layout/Navbar.tsx",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "layout_navbar_navbar",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/PageTransition.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_layout_pagetransition_tsx",
+      "target": "layout_pagetransition_pagetransitionprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/PageTransition.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_components_layout_pagetransition_tsx",
+      "target": "layout_pagetransition_pagetransition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Providers.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_layout_providers_tsx",
+      "target": "src_components_layout_pagetransition_tsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Providers.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_layout_providers_tsx",
+      "target": "layout_pagetransition_pagetransition",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/Providers.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_components_layout_providers_tsx",
+      "target": "layout_providers_providers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_layout_themetoggle_tsx",
+      "target": "layout_themetoggle_theme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_layout_themetoggle_tsx",
+      "target": "layout_themetoggle_getstoredtheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_components_layout_themetoggle_tsx",
+      "target": "layout_themetoggle_applytheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/layout/ThemeToggle.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_components_layout_themetoggle_tsx",
+      "target": "layout_themetoggle_themetoggle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/nosotros/CorporateTimeline.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_nosotros_corporatetimeline_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/nosotros/CorporateTimeline.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_nosotros_corporatetimeline_tsx",
+      "target": "lib_data_timeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/nosotros/CorporateTimeline.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_nosotros_corporatetimeline_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/nosotros/CorporateTimeline.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_nosotros_corporatetimeline_tsx",
+      "target": "nosotros_corporatetimeline_corporatetimeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/reviews/ReviewsGrid.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_reviews_reviewsgrid_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/reviews/ReviewsGrid.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_reviews_reviewsgrid_tsx",
+      "target": "lib_data_testimonials",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/reviews/ReviewsGrid.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_reviews_reviewsgrid_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/reviews/ReviewsGrid.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_reviews_reviewsgrid_tsx",
+      "target": "reviews_reviewsgrid_reviewsgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_services_processdiagram_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_services_processdiagram_tsx",
+      "target": "services_processdiagram_processstep",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_components_services_processdiagram_tsx",
+      "target": "services_processdiagram_processdiagramprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/ProcessDiagram.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_components_services_processdiagram_tsx",
+      "target": "services_processdiagram_processdiagram",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/ServiceIconBurst.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_components_services_serviceiconburst_tsx",
+      "target": "services_serviceiconburst_serviceiconburstprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/services/ServiceIconBurst.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_components_services_serviceiconburst_tsx",
+      "target": "services_serviceiconburst_serviceiconburst",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/servicios/ServicesGrid.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_servicios_servicesgrid_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/servicios/ServicesGrid.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_components_servicios_servicesgrid_tsx",
+      "target": "lib_data_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/servicios/ServicesGrid.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_servicios_servicesgrid_tsx",
+      "target": "src_lib_gsap_register_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/servicios/ServicesGrid.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_components_servicios_servicesgrid_tsx",
+      "target": "servicios_servicesgrid_servicesgrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_ui_button_tsx",
+      "target": "src_lib_utils_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_ui_button_tsx",
+      "target": "lib_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_ui_button_tsx",
+      "target": "ui_button_buttonprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Button.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_components_ui_button_tsx",
+      "target": "ui_button_button",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_ui_container_tsx",
+      "target": "src_lib_utils_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_ui_container_tsx",
+      "target": "lib_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_components_ui_container_tsx",
+      "target": "ui_container_containerprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_components_ui_container_tsx",
+      "target": "ui_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/ui/Container.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "ui_container_container",
+      "target": "lib_utils_cn"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/LoadingFallback.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_components_ui_loadingfallback_tsx",
+      "target": "ui_loadingfallback_loadingfallbackprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/LoadingFallback.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_components_ui_loadingfallback_tsx",
+      "target": "ui_loadingfallback_loadingfallback",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/NotFoundAnimation.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_components_ui_notfoundanimation_tsx",
+      "target": "ui_notfoundanimation_shortcircuittransformer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/ui/NotFoundAnimation.tsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "src_components_ui_notfoundanimation_tsx",
+      "target": "ui_notfoundanimation_notfoundanimation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_client_logos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_company_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_recent_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_nav_links",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L361",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_faq_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L394",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_testimonials",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L421",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_timeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/data.ts",
+      "source_location": "L430",
+      "weight": 1.0,
+      "source": "src_lib_data_ts",
+      "target": "lib_data_getservicebyslug",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/metadata.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_lib_metadata_ts",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "src_lib_data_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/metadata.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_lib_metadata_ts",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "lib_data_company",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "lib_data_services",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "lib_data_faq_items",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_loading3d",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_dynamicscrollvideohero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_dynamicherocanvas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_dynamictransformerenergyshowcase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_dynamictransformerassembly",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_dynamiccontactparticles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_dynamicoilparticles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/dynamic-imports.tsx",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "src_lib_dynamic_imports_tsx",
+      "target": "lib_dynamic_imports_dynamicnotfoundanimation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/metadata.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_lib_metadata_ts",
+      "target": "lib_metadata_defaultmetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/metadata.ts",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "src_lib_metadata_ts",
+      "target": "lib_metadata_createpagemetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_lib_transformer_phases_ts",
+      "target": "lib_transformer_phases_transformerphase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_lib_transformer_phases_ts",
+      "target": "lib_transformer_phases_transformer_phases",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "src_lib_transformer_phases_ts",
+      "target": "lib_transformer_phases_getphaseindex",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/transformer-phases.ts",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "src_lib_transformer_phases_ts",
+      "target": "lib_transformer_phases_mapscrolltovideotime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/utils.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_lib_utils_ts",
+      "target": "lib_utils_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/hooks/useReducedMotion.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_lib_hooks_usereducedmotion_ts",
+      "target": "hooks_usereducedmotion_usereducedmotion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "seo_json_ld_safejsonstringify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "seo_json_ld_getorganizationschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "seo_json_ld_getlocalbusinessschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "seo_json_ld_getfaqschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "seo_json_ld_gethomejsonldgraph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "src_lib_seo_json_ld_tsx",
+      "target": "seo_json_ld_jsonldscript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "seo_json_ld_jsonldscript",
+      "target": "seo_json_ld_safejsonstringify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "seo_json_ld_gethomejsonldgraph",
+      "target": "seo_json_ld_getorganizationschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "seo_json_ld_gethomejsonldgraph",
+      "target": "seo_json_ld_getlocalbusinessschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/lib/seo/json-ld.tsx",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "seo_json_ld_gethomejsonldgraph",
+      "target": "seo_json_ld_getfaqschema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/modules.d.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_types_modules_d_ts",
+      "target": "types_modules_d_burst",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/modules.d.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_types_modules_d_ts",
+      "target": "types_modules_d_html",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/types/modules.d.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_types_modules_d_ts",
+      "target": "types_modules_d_animeparams",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

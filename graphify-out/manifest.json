@@ -1,0 +1,292 @@
+{
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\.eslintrc.json": {
+    "mtime": 1779832220.6756804,
+    "ast_hash": "934a81616adbd809dfc38314baaa3409",
+    "semantic_hash": "934a81616adbd809dfc38314baaa3409"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\next.config.ts": {
+    "mtime": 1779836029.6725047,
+    "ast_hash": "6446edabc6fb4cfea608c227ed19d1b5",
+    "semantic_hash": "6446edabc6fb4cfea608c227ed19d1b5"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\package.json": {
+    "mtime": 1779838439.7058465,
+    "ast_hash": "b6584fdf9238768831daa2d968b97258",
+    "semantic_hash": "b6584fdf9238768831daa2d968b97258"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\postcss.config.mjs": {
+    "mtime": 1779832220.6756804,
+    "ast_hash": "d1283e7566e136247b268494a6a545eb",
+    "semantic_hash": "d1283e7566e136247b268494a6a545eb"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\tailwind.config.ts": {
+    "mtime": 1779838420.1613762,
+    "ast_hash": "90ea63812d496dbb54114e37c5582ead",
+    "semantic_hash": "90ea63812d496dbb54114e37c5582ead"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\tsconfig.json": {
+    "mtime": 1779832220.6746833,
+    "ast_hash": "0f30e8b7b30167c189aab9359ce09271",
+    "semantic_hash": "0f30e8b7b30167c189aab9359ce09271"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\layout.tsx": {
+    "mtime": 1779838425.6755283,
+    "ast_hash": "1181b1746cbf127ce4dbe8e62f6b2cd8",
+    "semantic_hash": "1181b1746cbf127ce4dbe8e62f6b2cd8"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\not-found.tsx": {
+    "mtime": 1779832220.6577303,
+    "ast_hash": "3a23f9a08b0d6abd34c8602ef2bace28",
+    "semantic_hash": "3a23f9a08b0d6abd34c8602ef2bace28"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\page.tsx": {
+    "mtime": 1779839904.6777053,
+    "ast_hash": "92fee069020ae7238adecf8fa9da2465",
+    "semantic_hash": "92fee069020ae7238adecf8fa9da2465"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\robots.ts": {
+    "mtime": 1779832220.6736808,
+    "ast_hash": "6d14b04fe799245b04d91ef47670a055",
+    "semantic_hash": "6d14b04fe799245b04d91ef47670a055"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\sitemap.ts": {
+    "mtime": 1779832220.6647048,
+    "ast_hash": "f932c256c1cfc5d955532387a4102812",
+    "semantic_hash": "f932c256c1cfc5d955532387a4102812"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\template.tsx": {
+    "mtime": 1779838077.0209703,
+    "ast_hash": "a21677b7be1b0dbeefe5008e12a21eaa",
+    "semantic_hash": "a21677b7be1b0dbeefe5008e12a21eaa"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\contacto\\page.tsx": {
+    "mtime": 1779836039.682442,
+    "ast_hash": "86bf67e2b7a9d9eedf6d42ca20bcc944",
+    "semantic_hash": "86bf67e2b7a9d9eedf6d42ca20bcc944"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\diagnostico-gratuito\\layout.tsx": {
+    "mtime": 1779832220.4173777,
+    "ast_hash": "a0dbc421142565c7121574e92083c891",
+    "semantic_hash": "a0dbc421142565c7121574e92083c891"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\diagnostico-gratuito\\page.tsx": {
+    "mtime": 1779832220.4173777,
+    "ast_hash": "038ed4dbbfe6807e6bea18a2de35d4f3",
+    "semantic_hash": "038ed4dbbfe6807e6bea18a2de35d4f3"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\faq\\page.tsx": {
+    "mtime": 1779838087.9948463,
+    "ast_hash": "c42cba7160e436651ebfe8e9a1792466",
+    "semantic_hash": "c42cba7160e436651ebfe8e9a1792466"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\nosotros\\page.tsx": {
+    "mtime": 1779836049.6718612,
+    "ast_hash": "ae0333f7a009fd1f319a84538baffd96",
+    "semantic_hash": "ae0333f7a009fd1f319a84538baffd96"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\reviews\\page.tsx": {
+    "mtime": 1779836044.5689967,
+    "ast_hash": "9221029680f84650235bead21daabdc7",
+    "semantic_hash": "9221029680f84650235bead21daabdc7"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\servicios\\page.tsx": {
+    "mtime": 1779832220.5709932,
+    "ast_hash": "a9d3799c4c77a9d6a30a14cb8e2bc94b",
+    "semantic_hash": "a9d3799c4c77a9d6a30a14cb8e2bc94b"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\app\\servicios\\[slug]\\page.tsx": {
+    "mtime": 1779832220.5709932,
+    "ast_hash": "ec7c589a4806e500e871375b413fa8db",
+    "semantic_hash": "ec7c589a4806e500e871375b413fa8db"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\contact\\ContactParticles.tsx": {
+    "mtime": 1779832220.6577303,
+    "ast_hash": "2c338f5665e7cc3581dff35485b42595",
+    "semantic_hash": "2c338f5665e7cc3581dff35485b42595"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\diagnostico\\OilParticles.tsx": {
+    "mtime": 1779832220.4173777,
+    "ast_hash": "7f8c849d260fa684e3f2f2e2ccf8231e",
+    "semantic_hash": "7f8c849d260fa684e3f2f2e2ccf8231e"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\faq\\FaqAccordion.tsx": {
+    "mtime": 1779832220.6756804,
+    "ast_hash": "5a3746caadb73d415eacf1015b75d866",
+    "semantic_hash": "5a3746caadb73d415eacf1015b75d866"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\forms\\LeadForm.tsx": {
+    "mtime": 1779832220.6667185,
+    "ast_hash": "98ce573fb6d36be12c5d508808dc86c1",
+    "semantic_hash": "98ce573fb6d36be12c5d508808dc86c1"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\AboutSnippet.tsx": {
+    "mtime": 1779832220.6746833,
+    "ast_hash": "8b677f35cde8b25c3affbae9cb0ca132",
+    "semantic_hash": "8b677f35cde8b25c3affbae9cb0ca132"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\ClientsLogos.tsx": {
+    "mtime": 1779836027.9254196,
+    "ast_hash": "71c877b90180705f01b27675a52d00ad",
+    "semantic_hash": "71c877b90180705f01b27675a52d00ad"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\HeroCanvas.tsx": {
+    "mtime": 1779832220.4173777,
+    "ast_hash": "73bd3dbd8b460886c245d8457b78ab34",
+    "semantic_hash": "73bd3dbd8b460886c245d8457b78ab34"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\LeadMagnetSection.tsx": {
+    "mtime": 1779832220.6756804,
+    "ast_hash": "4d38bb8e7bffe48794c1ac3f8891e825",
+    "semantic_hash": "4d38bb8e7bffe48794c1ac3f8891e825"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\ScrollVideoHero.tsx": {
+    "mtime": 1779838443.9721816,
+    "ast_hash": "47477a9aa563e570f792dc529fc51381",
+    "semantic_hash": "47477a9aa563e570f792dc529fc51381"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\ServicesBento.tsx": {
+    "mtime": 1779839887.5473979,
+    "ast_hash": "eca3773813748dcb7e3212537dc531b9",
+    "semantic_hash": "eca3773813748dcb7e3212537dc531b9"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\SocialProof.tsx": {
+    "mtime": 1779836029.3436728,
+    "ast_hash": "13c09390673bcf78cf38a46a684a6e63",
+    "semantic_hash": "13c09390673bcf78cf38a46a684a6e63"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\TransformerAssembly.tsx": {
+    "mtime": 1779836630.9105704,
+    "ast_hash": "5c385ecb6d9c0e4764ce7203038c205d",
+    "semantic_hash": "5c385ecb6d9c0e4764ce7203038c205d"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\home\\TransformerEnergyShowcase.tsx": {
+    "mtime": 1779839903.402504,
+    "ast_hash": "29ae5163f1b44619b6f75999c3106c30",
+    "semantic_hash": "29ae5163f1b44619b6f75999c3106c30"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\layout\\Footer.tsx": {
+    "mtime": 1779838445.1292405,
+    "ast_hash": "4f9864ef34f62d8e936aa22720903870",
+    "semantic_hash": "4f9864ef34f62d8e936aa22720903870"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\layout\\Navbar.tsx": {
+    "mtime": 1779838430.984362,
+    "ast_hash": "02ed2e2c50c8721a8c9147de8421b7a4",
+    "semantic_hash": "02ed2e2c50c8721a8c9147de8421b7a4"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\layout\\PageTransition.tsx": {
+    "mtime": 1779832220.6736808,
+    "ast_hash": "d2fe5a910c81ecd140ae0033db23c588",
+    "semantic_hash": "d2fe5a910c81ecd140ae0033db23c588"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\layout\\Providers.tsx": {
+    "mtime": 1779832220.6756804,
+    "ast_hash": "b9bbabb5cd1134d3cbc54a204268007d",
+    "semantic_hash": "b9bbabb5cd1134d3cbc54a204268007d"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\layout\\ThemeToggle.tsx": {
+    "mtime": 1779838424.513494,
+    "ast_hash": "feb27cb0e51153deb6e194514bd8a5a4",
+    "semantic_hash": "feb27cb0e51153deb6e194514bd8a5a4"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\nosotros\\CorporateTimeline.tsx": {
+    "mtime": 1779832220.6756804,
+    "ast_hash": "344a03692aca1952f30227dc860b44f5",
+    "semantic_hash": "344a03692aca1952f30227dc860b44f5"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\reviews\\ReviewsGrid.tsx": {
+    "mtime": 1779832220.6776927,
+    "ast_hash": "82cc0f904ee0736987ae63e6337b38a6",
+    "semantic_hash": "82cc0f904ee0736987ae63e6337b38a6"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\services\\ProcessDiagram.tsx": {
+    "mtime": 1779832220.559017,
+    "ast_hash": "3aab0ac6d07c6f7b4bb4b74eeab580eb",
+    "semantic_hash": "3aab0ac6d07c6f7b4bb4b74eeab580eb"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\services\\ServiceIconBurst.tsx": {
+    "mtime": 1779832220.6736808,
+    "ast_hash": "f6b46f5a66767325f73268b80b615135",
+    "semantic_hash": "f6b46f5a66767325f73268b80b615135"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\servicios\\ServicesGrid.tsx": {
+    "mtime": 1779832220.6657054,
+    "ast_hash": "28f846c0cbbcc9c6f61a6d1f20ac4eee",
+    "semantic_hash": "28f846c0cbbcc9c6f61a6d1f20ac4eee"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\ui\\Button.tsx": {
+    "mtime": 1779838435.989783,
+    "ast_hash": "9f11261eecdf4cdcc1217448eac5404b",
+    "semantic_hash": "9f11261eecdf4cdcc1217448eac5404b"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\ui\\Container.tsx": {
+    "mtime": 1779832220.4183693,
+    "ast_hash": "4c9afd32824dbab8c7bfdc7a582945d7",
+    "semantic_hash": "4c9afd32824dbab8c7bfdc7a582945d7"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\ui\\LoadingFallback.tsx": {
+    "mtime": 1779832220.4482892,
+    "ast_hash": "554dd5ebbec0a63948398530b570ef11",
+    "semantic_hash": "554dd5ebbec0a63948398530b570ef11"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\components\\ui\\NotFoundAnimation.tsx": {
+    "mtime": 1779832220.6756804,
+    "ast_hash": "bb47e1a57a21b1d58e23af392f351d4b",
+    "semantic_hash": "bb47e1a57a21b1d58e23af392f351d4b"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\data.ts": {
+    "mtime": 1779836026.026614,
+    "ast_hash": "cc18d4bdbc6777ce3a3293e871d3de2c",
+    "semantic_hash": "cc18d4bdbc6777ce3a3293e871d3de2c"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\dynamic-imports.tsx": {
+    "mtime": 1779839904.0102754,
+    "ast_hash": "0c49b9115ea6e2fde650d91dc7c51131",
+    "semantic_hash": "0c49b9115ea6e2fde650d91dc7c51131"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\gsap-register.ts": {
+    "mtime": 1779832220.420375,
+    "ast_hash": "7482c8a4d30ffd3f74d03142fcaaad65",
+    "semantic_hash": "7482c8a4d30ffd3f74d03142fcaaad65"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\metadata.ts": {
+    "mtime": 1779832220.6746833,
+    "ast_hash": "c9b910de9d26b11ef3460dc4330e2989",
+    "semantic_hash": "c9b910de9d26b11ef3460dc4330e2989"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\transformer-phases.ts": {
+    "mtime": 1779836610.2124233,
+    "ast_hash": "da0105c47ea9eccda8f01c4ca690e59d",
+    "semantic_hash": "da0105c47ea9eccda8f01c4ca690e59d"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\utils.ts": {
+    "mtime": 1779832220.6746833,
+    "ast_hash": "e8758ffc4feefd2dbe55f574d80c24ab",
+    "semantic_hash": "e8758ffc4feefd2dbe55f574d80c24ab"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\hooks\\useReducedMotion.ts": {
+    "mtime": 1779832220.6746833,
+    "ast_hash": "f0822f1696e19295b65ce5c2aea2549f",
+    "semantic_hash": "f0822f1696e19295b65ce5c2aea2549f"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\lib\\seo\\json-ld.tsx": {
+    "mtime": 1779838072.399857,
+    "ast_hash": "70f4c618b3dfd4acf57de440a7f5873d",
+    "semantic_hash": "70f4c618b3dfd4acf57de440a7f5873d"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\src\\types\\modules.d.ts": {
+    "mtime": 1779832220.6736808,
+    "ast_hash": "37485a776ddc05303c2fa5840a21d0ec",
+    "semantic_hash": "37485a776ddc05303c2fa5840a21d0ec"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\video-transformador.mp4": {
+    "mtime": 1779836180.9083395,
+    "ast_hash": "9d97454f259e8046b3f047a7e0e6694f",
+    "semantic_hash": "9d97454f259e8046b3f047a7e0e6694f"
+  },
+  "C:\\computer-files\\WEBSITES\\proyectos\\jsecology\\public\\videos\\transformador.mp4": {
+    "mtime": 1779836180.9083395,
+    "ast_hash": "9d97454f259e8046b3f047a7e0e6694f",
+    "semantic_hash": "9d97454f259e8046b3f047a7e0e6694f"
+  }
+}

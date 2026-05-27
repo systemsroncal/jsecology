@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface: #ffffff;
+    --surface-elevated: #f7fbf8;
+    --surface-muted: #eef6f1;
+    --foreground: #141a18;
+    --foreground-secondary: #2a332f;
+    --foreground-muted: #4a5651;
+    --grid-pattern: linear-gradient(to right, rgba(22, 101, 52, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(22, 101, 52, 0.07) 1px, transparent 1px);
+    color-scheme: light;
+  }
+
+  .dark {
+    --surface: #141a18;
+    --surface-elevated: #1c2420;
+    --surface-muted: #0d1110;
+    --foreground: #eef2f0;
+    --foreground-secondary: #c5d0ca;
+    --foreground-muted: #8fa099;
+    --grid-pattern: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    @apply bg-surface;
+  }
+
+  body {
+    @apply bg-surface text-foreground font-body antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-950;
+  }
+
+  .dark ::selection {
+    @apply bg-brand-600/40 text-white;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-5 sm:px-8 md:px-12 lg:px-20 xl:px-24 py-16 sm:py-20 md:py-24 lg:py-30;
+  }
+
+  .heading-display {
+    @apply font-display font-semibold tracking-tight text-foreground;
+  }
+
+  .text-body {
+    @apply text-foreground-secondary;
+  }
+
+  .text-caption {
+    @apply text-foreground-muted;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-accent {
+    @apply text-brand-800 dark:text-brand-400;
+  }
+
+  .industrial-grid {
+    @apply bg-grid-pattern bg-grid;
+  }
+
+  .glass-panel {
+    @apply backdrop-blur-xl shadow-sm dark:shadow-none;
+    background-color: color-mix(in srgb, var(--surface-elevated) 94%, transparent);
+    border: 1px solid color-mix(in srgb, var(--foreground) 12%, transparent);
+  }
+
+  .dark .glass-panel {
+    background-color: color-mix(in srgb, var(--surface-elevated) 88%, transparent);
+    border-color: rgba(65, 77, 72, 0.45);
+  }
+
+  .btn-press {
+    @apply active:scale-[0.97] transition-transform duration-150 ease-out;
+  }
+
+  .theme-border {
+    @apply border-industrial-200 dark:border-industrial-700/70;
+  }
+}
+
+@layer utilities {
+  .text-gradient-energy {
+    @apply bg-gradient-to-r from-brand-800 via-brand-700 to-energy-600 bg-clip-text text-transparent dark:from-brand-300 dark:via-brand-400 dark:to-energy-400;
+  }
+}

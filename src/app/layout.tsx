@@ -4,7 +4,7 @@ import Script from "next/script";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { defaultMetadata } from "@/lib/metadata";
-import "./globals.css";
+import { PageTransitionClient } from "@/components/layout/PageTransitionClient";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -38,7 +38,11 @@ export default function RootLayout({
           {`try{var t=localStorage.getItem("theme");if(t==="dark")document.documentElement.classList.add("dark")}catch(e){}`}
         </Script>
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1">
+          <PageTransitionClient>
+            {children}
+          </PageTransitionClient>
+        </main>
         <Footer />
       </body>
     </html>

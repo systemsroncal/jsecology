@@ -12,7 +12,7 @@ interface ClientsLogosProps {
 }
 
 export function ClientsLogos({
-  title = "Nuestros clientes",
+  title = "NUESTROS CLIENTES",
   subtitle = "Empresas del sector energético que confían en JS ECOLOGY S.A.C.",
   className = "",
 }: ClientsLogosProps) {

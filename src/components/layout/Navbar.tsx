@@ -15,7 +15,7 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    const onScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
@@ -37,7 +37,7 @@ export function Navbar() {
         className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-12 lg:px-20"
         aria-label="Navegación principal"
       >
-        <Link href="/" className="group flex items-center gap-3 btn-press">
+        <Link href="/" className="group flex items-center gap-3">
           <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-brand-200 bg-brand-50 dark:border-brand-500/30 dark:bg-brand-600/20">
             <span className="font-display text-lg font-bold text-brand-700 dark:text-brand-400">
               JS

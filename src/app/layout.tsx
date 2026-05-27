@@ -1,10 +1,18 @@
 import type { Metadata } from "next";
 import { DM_Sans, Source_Sans_3 } from "next/font/google";
-import Script from "next/script";
-import { Navbar } from "@/components/layout/Navbar";
-import { Footer } from "@/components/layout/Footer";
+import dynamic from "next/dynamic";
 import { defaultMetadata } from "@/lib/metadata";
-import { PageTransitionClient } from "@/components/layout/PageTransitionClient";
+import "./globals.css";
+
+const Navbar = dynamic(
+  () => import("@/components/layout/Navbar").then((m) => m.Navbar),
+  { loading: () => <header className="h-16 shrink-0" aria-hidden="true" /> }
+);
+
+const Footer = dynamic(
+  () => import("@/components/layout/Footer").then((m) => m.Footer),
+  { loading: () => <footer className="h-24 shrink-0" aria-hidden="true" /> }
+);
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -33,16 +41,12 @@ export default function RootLayout({
       className={`${dmSans.variable} ${sourceSans.variable}`}
       suppressHydrationWarning
     >
+      <head>
+        <script src="/theme-init.js" />
+      </head>
       <body className="min-h-screen flex flex-col bg-surface text-foreground font-body antialiased">
-        <Script id="theme-init" strategy="beforeInteractive">
-          {`try{var t=localStorage.getItem("theme");if(t==="dark")document.documentElement.classList.add("dark")}catch(e){}`}
-        </Script>
         <Navbar />
-        <main className="flex-1">
-          <PageTransitionClient>
-            {children}
-          </PageTransitionClient>
-        </main>
+        <main className="flex-1">{children}</main>
         <Footer />
       </body>
     </html>

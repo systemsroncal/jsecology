@@ -33,12 +33,12 @@ export const COMPANY = {
   url: "https://jsecologysac.com",
 } as const;
 
-/** Logos de clientes — archivos locales en /public/clientes/ (reemplazar por JPG reales cuando estén disponibles) */
+/** Logos de clientes — JPG descargados del sitio original (Wayback) */
 export const CLIENT_LOGOS = Array.from({ length: 21 }, (_, i) => {
   const num = String(i + 1).padStart(2, "0");
   return {
     id: num,
-    src: `/clientes/cliente-${num}.svg`,
+    src: `/clientes/cliente-${num}.jpg`,
     alt: `Cliente corporativo ${i + 1} — JS ECOLOGY S.A.C.`,
   };
 });

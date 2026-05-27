@@ -43,10 +43,8 @@ export const staggerContainer: Variants = {
 };
 
 export const pageTransition: Transition = {
-  type: "spring",
-  stiffness: 320,
-  damping: 32,
-  mass: 0.85,
+  duration: 0.4,
+  ease: EASE_OUT,
 };
 
 export const revealTransition = (delay = 0): Transition => ({

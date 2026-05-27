@@ -1,9 +1,8 @@
 "use client";
 
-import { AnimatePresence } from "motion/react";
 import { usePathname } from "next/navigation";
 import { ReactNode, useEffect } from "react";
-import { PageTransition } from "./PageTransition";
+import { PageTransitionClient } from "./PageTransitionClient";
 
 export function Providers({ children }: { children: ReactNode }) {
   const pathname = usePathname();
@@ -30,9 +29,5 @@ export function Providers({ children }: { children: ReactNode }) {
     };
   }, [pathname]);
 
-  return (
-    <AnimatePresence mode="wait" initial={false}>
-      <PageTransition key={pathname}>{children}</PageTransition>
-    </AnimatePresence>
-  );
+  return <PageTransitionClient key={pathname}>{children}</PageTransitionClient>;
 }

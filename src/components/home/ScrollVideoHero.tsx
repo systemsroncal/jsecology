@@ -4,20 +4,19 @@ import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { COMPANY } from "@/lib/data";
 import { gsap, ScrollTrigger } from "@/lib/gsap-register";
+import { syncScrubVideo } from "@/lib/scroll-video-scrub";
 import {
   TRANSFORMER_PHASES,
   getPhaseIndex,
-  mapScrollToVideoTime,
-  HERO_SCROLL_END,
-  HERO_SCROLL_END_MOBILE,
-  HERO_SCRUB_SMOOTH,
+  getPhasePosition,
+  getHeroScrollEnd,
 } from "@/lib/transformer-phases";
 import Link from "next/link";
 import { motion } from "motion/react";
+import { HeroParticleBackground } from "./HeroParticleBackground";
 import { useEffect, useRef, useState } from "react";
 
 const VIDEO_SRC = "/videos/transformador.mp4";
-const VIDEO_LERP = 0.14;
 
 export function ScrollVideoHero() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -25,12 +24,71 @@ export function ScrollVideoHero() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const heroTextRef = useRef<HTMLDivElement>(null);
   const hintRef = useRef<HTMLDivElement>(null);
-  const targetTimeRef = useRef(0);
-  const [progress, setProgress] = useState(0);
+  const progressBarRef = useRef<HTMLDivElement>(null);
+  const progressPctRef = useRef<HTMLSpanElement>(null);
+  const phaseNumRef = useRef<HTMLSpanElement>(null);
+  const phaseLabelRef = useRef<HTMLParagraphElement>(null);
+  const phaseDescRef = useRef<HTMLParagraphElement>(null);
+  const phaseListRef = useRef<HTMLDivElement>(null);
+  const lastPhaseRef = useRef(0);
   const [phaseIndex, setPhaseIndex] = useState(0);
   const [videoReady, setVideoReady] = useState(false);
 
   const currentPhase = TRANSFORMER_PHASES[phaseIndex];
+
+  const updatePhaseRail = (position: number) => {
+    if (!phaseListRef.current) return;
+
+    phaseListRef.current
+      .querySelectorAll<HTMLElement>("[data-phase-idx]")
+      .forEach((el) => {
+        const idx = Number(el.dataset.phaseIdx);
+        const fill = Math.max(0, Math.min(1, position - idx));
+        const scale = 0.9 + fill * 0.35;
+        el.style.transform = `scale(${scale})`;
+        el.style.opacity = String(0.35 + fill * 0.65);
+      });
+
+    phaseListRef.current
+      .querySelectorAll<HTMLElement>("[data-phase-label]")
+      .forEach((el) => {
+        const idx = Number(el.dataset.phaseLabel);
+        const fill = Math.max(0, Math.min(1, position - idx));
+        el.style.opacity = String(0.4 + fill * 0.6);
+      });
+  };
+
+  const updateScrollUI = (progress: number) => {
+    const pct = Math.round(progress * 100);
+    const position = getPhasePosition(progress);
+    const phaseIdx = getPhaseIndex(progress);
+
+    if (progressBarRef.current) {
+      progressBarRef.current.style.transform = `scaleX(${Math.max(0.02, progress)})`;
+    }
+    if (progressPctRef.current) {
+      progressPctRef.current.textContent = `${pct}%`;
+    }
+
+    updatePhaseRail(position);
+
+    if (phaseIdx !== lastPhaseRef.current) {
+      lastPhaseRef.current = phaseIdx;
+      const phase = TRANSFORMER_PHASES[phaseIdx];
+
+      if (phaseNumRef.current) {
+        phaseNumRef.current.textContent = `Fase ${phaseIdx + 1}/${TRANSFORMER_PHASES.length}`;
+      }
+      if (phaseLabelRef.current) {
+        phaseLabelRef.current.textContent = phase.label;
+      }
+      if (phaseDescRef.current) {
+        phaseDescRef.current.textContent = phase.description;
+      }
+
+      setPhaseIndex(phaseIdx);
+    }
+  };
 
   useEffect(() => {
     const reducedMotion = window.matchMedia(
@@ -43,21 +101,24 @@ export function ScrollVideoHero() {
       if (heroTextRef.current) {
         gsap.from(heroTextRef.current.children, {
           opacity: 0,
-          y: 28,
-          duration: 1,
-          stagger: 0.09,
-          ease: "power2.out",
-          delay: 0.1,
+          y: 40, // Starting position
+          duration: 1.2,
+          stagger: {
+            amount: 0.15,
+            from: "random", // More organic feel
+            ease: "power2.out"
+          },
+          ease: "elastic.out(0.8, 0.3)", // Emil Kowalski: organic, physical-feeling
         });
       }
 
       if (hintRef.current) {
         gsap.from(hintRef.current, {
           opacity: 0,
-          y: 12,
-          duration: 0.7,
-          ease: "power2.out",
-          delay: 0.65,
+          y: 20,
+          duration: 0.8,
+          ease: "elastic.out(0.5, 0.3)", // Emil Kowalski: ease-out curves only
+          delay: 0.7,
         });
       }
     }, containerRef);
@@ -100,64 +161,69 @@ export function ScrollVideoHero() {
 
     video.pause();
 
-    let rafId = 0;
-    let running = true;
+    const updateScrollUI = (progress: number) => {
+      const pct = Math.round(progress * 100);
+      const position = getPhasePosition(progress);
+      const phaseIdx = getPhaseIndex(progress);
 
-    const smoothVideoFrame = () => {
-      if (!running || !Number.isFinite(video.duration) || video.duration <= 0) {
-        rafId = requestAnimationFrame(smoothVideoFrame);
-        return;
+      if (progressBarRef.current) {
+        progressBarRef.current.style.transform = `scaleX(${Math.max(0.02, progress)})`;
+      }
+      if (progressPctRef.current) {
+        progressPctRef.current.textContent = `${pct}%`;
       }
 
-      const target = targetTimeRef.current;
-      const diff = target - video.currentTime;
+      updatePhaseRail(position);
 
-      if (Math.abs(diff) > 0.008) {
-        video.currentTime += diff * VIDEO_LERP;
-      } else if (Math.abs(diff) > 0.0005) {
-        video.currentTime = target;
+      if (phaseIdx !== lastPhaseRef.current) {
+        lastPhaseRef.current = phaseIdx;
+        const phase = TRANSFORMER_PHASES[phaseIdx];
+
+        if (phaseNumRef.current) {
+          phaseNumRef.current.textContent = `Fase ${phaseIdx + 1}/${TRANSFORMER_PHASES.length}`;
+        }
+        if (phaseLabelRef.current) {
+          phaseLabelRef.current.textContent = phase.label;
+        }
+        if (phaseDescRef.current) {
+          phaseDescRef.current.textContent = phase.description;
+        }
+
+        setPhaseIndex(phaseIdx);
       }
-
-      rafId = requestAnimationFrame(smoothVideoFrame);
     };
 
-    rafId = requestAnimationFrame(smoothVideoFrame);
-
     const ctx = gsap.context(() => {
-      const scrollEnd = window.matchMedia("(max-width: 767px)").matches
-        ? HERO_SCROLL_END_MOBILE
-        : HERO_SCROLL_END;
+      const scrollEnd = getHeroScrollEnd(
+        window.matchMedia("(max-width: 767px)").matches
+      );
 
       ScrollTrigger.create({
         trigger: container,
         start: "top top",
         end: scrollEnd,
         pin: pin,
-        scrub: HERO_SCRUB_SMOOTH,
+        scrub: true,
         anticipatePin: 1,
         invalidateOnRefresh: true,
         onUpdate: (self) => {
-          const p = self.progress;
-          setProgress(p);
-          setPhaseIndex(getPhaseIndex(p));
-
-          if (Number.isFinite(video.duration) && video.duration > 0) {
-            targetTimeRef.current = mapScrollToVideoTime(p, video.duration);
-          }
+          const progress = self.progress;
+          updateScrollUI(progress);
+          syncScrubVideo(video, progress);
         },
       });
 
       if (heroTextRef.current) {
         gsap.to(heroTextRef.current, {
           opacity: 0,
-          y: -48,
-          filter: "blur(4px)",
+          y: -40,
           ease: "power1.inOut",
+          force3D: true,
           scrollTrigger: {
             trigger: container,
             start: "top top",
             end: "+=22%",
-            scrub: 1.2,
+            scrub: true,
           },
         });
       }
@@ -171,17 +237,13 @@ export function ScrollVideoHero() {
             trigger: container,
             start: "top top",
             end: "+=12%",
-            scrub: 1,
+            scrub: true,
           },
         });
       }
     }, container);
 
-    return () => {
-      running = false;
-      cancelAnimationFrame(rafId);
-      ctx.revert();
-    };
+    return () => ctx.revert();
   }, [videoReady]);
 
   return (
@@ -194,9 +256,10 @@ export function ScrollVideoHero() {
         ref={pinRef}
         className="relative h-screen w-full overflow-hidden bg-surface"
       >
+        <HeroParticleBackground />
         <video
           ref={videoRef}
-          className="absolute inset-0 h-full w-full scale-[1.02] object-cover will-change-transform"
+          className="absolute inset-0 h-full w-full scale-[1.02] object-cover [transform:translateZ(0)]"
           src={VIDEO_SRC}
           muted
           playsInline
@@ -251,26 +314,29 @@ export function ScrollVideoHero() {
           </span>
           <motion.span
             className="block h-10 w-px origin-top bg-gradient-to-b from-brand-600 to-transparent dark:from-brand-400"
-            animate={{ scaleY: [1, 0.55, 1], opacity: [0.5, 1, 0.5] }}
-            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+            animate={{ y: [0, -10, 0] }}
+            transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
           />
         </div>
 
-        <div className="absolute right-6 top-1/2 z-20 hidden max-h-[70vh] -translate-y-1/2 flex-col gap-2 overflow-y-auto lg:flex">
+        <div
+          ref={phaseListRef}
+          className="absolute right-6 top-1/2 z-20 hidden max-h-[70vh] -translate-y-1/2 flex-col gap-2 overflow-y-auto lg:flex"
+        >
           {TRANSFORMER_PHASES.map((phase, i) => (
             <div key={phase.id} className="flex items-center gap-3">
               <div
-                className={`h-2 w-2 shrink-0 rounded-full transition-all duration-500 ease-out ${
-                  i <= phaseIndex
-                    ? "scale-125 bg-brand-600 shadow-[0_0_8px_rgba(22,163,74,0.5)] dark:bg-brand-500"
-                    : "scale-100 bg-industrial-300 dark:bg-industrial-700"
+                data-phase-idx={i}
+                className={`h-2 w-2 shrink-0 rounded-full bg-brand-600 shadow-[0_0_8px_rgba(22,163,74,0.5)] dark:bg-brand-500 ${
+                  i <= phaseIndex ? "opacity-100" : "opacity-35"
                 }`}
               />
               <span
-                className={`font-display text-[10px] uppercase tracking-wider transition-colors duration-500 ${
+                data-phase-label={i}
+                className={`font-display text-[10px] uppercase tracking-wider ${
                   i <= phaseIndex
-                    ? "text-brand-800 dark:text-brand-400"
-                    : "text-foreground-muted"
+                    ? "text-brand-800 opacity-100 dark:text-brand-400"
+                    : "text-foreground-muted opacity-40"
                 }`}
               >
                 {phase.label}
@@ -282,23 +348,35 @@ export function ScrollVideoHero() {
         <div className="absolute bottom-8 left-1/2 z-20 w-full max-w-xl -translate-x-1/2 px-6">
           <div className="glass-panel rounded-2xl px-5 py-4 shadow-md shadow-brand-950/5">
             <div className="mb-3 flex items-center justify-between gap-4">
-              <span className="text-accent font-display text-[10px] uppercase tracking-widest">
+              <span
+                ref={phaseNumRef}
+                className="text-accent font-display text-[10px] uppercase tracking-widest"
+              >
                 Fase {phaseIndex + 1}/{TRANSFORMER_PHASES.length}
               </span>
-              <span className="font-display text-[10px] text-foreground-muted">
-                {Math.round(progress * 100)}%
+              <span
+                ref={progressPctRef}
+                className="font-display text-[10px] text-foreground-muted"
+              >
+                0%
               </span>
             </div>
             <div className="mb-3 h-1.5 overflow-hidden rounded-full bg-industrial-200 dark:bg-industrial-800">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-brand-700 via-brand-500 to-energy-500 transition-[width] duration-300 ease-out dark:from-brand-600 dark:via-brand-400 dark:to-energy-400"
-                style={{ width: `${Math.max(2, progress * 100)}%` }}
+                ref={progressBarRef}
+                className="h-full w-full origin-left scale-x-[0.02] rounded-full bg-gradient-to-r from-brand-700 via-brand-500 to-energy-500 dark:from-brand-600 dark:via-brand-400 dark:to-energy-400 [transform:translateZ(0)]"
               />
             </div>
-            <p className="font-display text-sm font-semibold text-foreground">
+            <p
+              ref={phaseLabelRef}
+              className="font-display text-sm font-semibold text-foreground"
+            >
               {currentPhase.label}
             </p>
-            <p className="text-caption mt-1 text-xs leading-relaxed">
+            <p
+              ref={phaseDescRef}
+              className="text-caption mt-1 text-xs leading-relaxed"
+            >
               {currentPhase.description}
             </p>
           </div>

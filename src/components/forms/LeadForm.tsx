@@ -35,6 +35,7 @@ function MagneticInput({
 } & React.InputHTMLAttributes<HTMLInputElement>) {
   const containerRef = useRef<HTMLDivElement>(null);
   const labelRef = useRef<HTMLLabelElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
 
   const handleMouseMove = useCallback((e: React.MouseEvent) => {
     if (!containerRef.current || !labelRef.current) return;
@@ -60,16 +61,17 @@ function MagneticInput({
       <label
         ref={labelRef}
         htmlFor={props.id}
-        className="text-caption mb-2 block text-xs font-display transition-transform duration-200 ease-out"
+        className="text-caption mb-2 block text-xs font-display pointer-events-none"
       >
         {label}
       </label>
       <input
+        ref={inputRef}
         {...props}
         className={cn(
           "w-full rounded-lg border theme-border bg-surface px-4 py-3 text-sm text-foreground",
           "placeholder:text-foreground-muted transition-colors duration-200 ease-out",
-          "focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20",
+          "focus:outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 focus:ring-offset-0",
           error ? "border-red-500/60 shake-field" : ""
         )}
       />

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Source_Sans_3 } from "next/font/google";
 import dynamic from "next/dynamic";
+import Script from "next/script";
 import { defaultMetadata } from "@/lib/metadata";
 import "./globals.css";
 
@@ -42,7 +43,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        <script src="/theme-init.js" />
+        <Script src="/theme-init.js" strategy="beforeInteractive" />
       </head>
       <body className="min-h-screen flex flex-col bg-surface text-foreground font-body antialiased">
         <Navbar />
